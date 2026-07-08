@@ -22,8 +22,5 @@ To understand how market sentiment affects trading behavior, profitability, and 
 - Profitability Analysis
 - Data Visualization
 
-## Files
-- `Bitcoin_Market_Sentiment_Analysis.ipynb` – Complete analysis notebook
-
 ## Author
 Priya Komati
